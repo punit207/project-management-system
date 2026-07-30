@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team</title>
+
+    <link rel="stylesheet" href="css/team.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Team Management</h1>
+
+    <form id="teamForm">
+
+        <input
+        type="text"
+        id="name"
+        placeholder="Member Name"
+        required>
+
+        <input
+        type="email"
+        id="email"
+        placeholder="Email"
+        required>
+
+        <select id="role">
+
+            <option>Developer</option>
+            <option>Designer</option>
+            <option>Tester</option>
+            <option>Manager</option>
+
+        </select>
+
+        <button>Add Member</button>
+
+    </form>
+
+    <div id="teamList"></div>
+
+</div>
+
+<script src="js/team.js"></script>
+
+</body>
+</html>

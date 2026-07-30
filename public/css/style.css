@@ -1,0 +1,291 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+    background:#f4f6f9;
+}
+
+
+/* ================= SIDEBAR ================= */
+
+.sidebar{
+
+    width:240px;
+    height:100vh;
+    background:#111827;
+    color:white;
+    position:fixed;
+    left:0;
+    top:0;
+    padding:20px;
+
+}
+
+
+.sidebar h2{
+
+    margin-bottom:30px;
+    font-size:25px;
+
+}
+
+
+.sidebar a{
+
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:14px;
+    margin:8px 0;
+    border-radius:8px;
+
+}
+
+
+.sidebar a:hover,
+.sidebar .active{
+
+    background:#2563eb;
+
+}
+
+
+
+/* ================= PROJECT PAGE ================= */
+
+
+.project-container{
+
+    margin-left:260px;
+    padding:30px;
+
+}
+
+
+.project-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+
+}
+
+
+.project-header h1{
+
+    font-size:32px;
+
+}
+
+
+
+.project-header button{
+
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+
+}
+
+
+
+.project-form{
+
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:30px;
+
+}
+
+
+.project-form input,
+.project-form textarea,
+.project-form select{
+
+
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ddd;
+    border-radius:8px;
+
+}
+
+
+.project-form textarea{
+
+    height:120px;
+
+}
+
+
+
+.project-form button{
+
+    background:#16a34a;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+
+}
+
+
+
+/* ================= PROJECT CARD ================= */
+
+
+.project-list{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+
+}
+
+
+.project-card{
+
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+.card-top{
+
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:15px;
+
+}
+
+
+.status{
+
+    background:#22c55e;
+    color:white;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:12px;
+
+}
+
+
+
+.card-footer{
+
+    margin-top:20px;
+
+}
+
+
+.card-footer button{
+
+    padding:8px 15px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+
+}
+
+
+.edit{
+
+    background:#facc15;
+
+}
+
+
+.delete{
+
+    background:#ef4444;
+    color:white;
+
+}
+
+
+
+/* ================= LOGIN REGISTER ================= */
+
+
+.auth-container{
+
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+
+.auth-box{
+
+    background:white;
+    width:350px;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+
+}
+
+
+.auth-box h1{
+
+    text-align:center;
+    margin-bottom:20px;
+
+}
+
+
+.auth-box input{
+
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ddd;
+    border-radius:8px;
+
+}
+
+
+.auth-box button{
+
+    width:100%;
+    padding:12px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+
+}
+
+
+.auth-box p{
+
+    text-align:center;
+    margin-top:15px;
+
+}
+
+
+.auth-box a{
+
+    color:#2563eb;
+    text-decoration:none;
+
+}

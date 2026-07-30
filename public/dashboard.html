@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <div class="header">
+        <h1>Dashboard</h1>
+        <p>Welcome to Project Management System 👋</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon blue">
+                <i class="fas fa-folder"></i>
+            </div>
+
+            <div class="content">
+                <h3>Total Projects</h3>
+                <h2 id="totalProjects">0</h2>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="icon green">
+                <i class="fas fa-list-check"></i>
+            </div>
+
+            <div class="content">
+                <h3>Total Tasks</h3>
+                <h2 id="totalTasks">0</h2>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="icon orange">
+                <i class="fas fa-users"></i>
+            </div>
+
+            <div class="content">
+                <h3>Team Members</h3>
+                <h2 id="totalMembers">0</h2>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="icon purple">
+                <i class="fas fa-check-circle"></i>
+            </div>
+
+            <div class="content">
+                <h3>Completed</h3>
+                <h2 id="completedTasks">0</h2>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="icon red">
+                <i class="fas fa-hourglass-half"></i>
+            </div>
+
+            <div class="content">
+                <h3>Pending</h3>
+                <h2 id="pendingTasks">0</h2>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="icon sky">
+                <i class="fas fa-spinner"></i>
+            </div>
+
+            <div class="content">
+                <h3>In Progress</h3>
+                <h2 id="inProgressTasks">0</h2>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="bottom">
+
+        <div class="progress-box">
+
+            <h2>Project Progress</h2>
+
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <p>75% Completed</p>
+
+        </div>
+
+        <div class="activity">
+
+            <h2>Recent Activity</h2>
+
+            <ul>
+                <li>✅ New Project Created</li>
+                <li>👨 New Team Member Added</li>
+                <li>📋 Task Assigned</li>
+                <li>✔ Task Completed</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

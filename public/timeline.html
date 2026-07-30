@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Timeline</title>
+
+<link rel="stylesheet" href="css/timeline.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>Project Timeline</h1>
+
+<form id="timelineForm">
+
+<input
+type="text"
+id="title"
+placeholder="Timeline Title"
+required>
+
+<textarea
+id="description"
+placeholder="Description"
+required></textarea>
+
+<input
+type="date"
+id="date"
+required>
+
+<select id="status">
+
+<option value="Started">Started</option>
+
+<option value="In Progress">In Progress</option>
+
+<option value="Completed">Completed</option>
+
+</select>
+
+<button>Add Timeline</button>
+
+</form>
+
+<div id="timelineList"></div>
+
+</div>
+
+<script src="js/timeline.js"></script>
+
+</body>
+</html>
